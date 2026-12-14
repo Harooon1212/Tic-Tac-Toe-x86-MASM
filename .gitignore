@@ -1,0 +1,30 @@
+# Visual Studio / MASM build artifacts
+Debug/
+Release/
+x64/
+Win32/
+build/
+.vs/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.lst
+*.map
+*.exp
+*.lib
+*.res
+*.tlog
+*.log
+*.lastbuildstate
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+ipch/
+Browse.VC.db*
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
