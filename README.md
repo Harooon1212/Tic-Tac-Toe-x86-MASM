@@ -6,10 +6,8 @@ A two-player console Tic-Tac-Toe game written in **x86 Assembly Language (MASM)*
 
 - **Course:** Computer Organisation & Assembly Language
 - **Submitted To:** Ma'am Asma Basit
-- **Group Members:**
-  - Umair Ali (`01-134231-094`)
-  - Muhammad Haroon (`01-134231-052`)
-
+- **Auther**
+  - Muhammad Haroon
 ---
 
 ## Features
@@ -169,7 +167,3 @@ As documented in [`docs/PROJECT_REPORT.md`](docs/PROJECT_REPORT.md):
 - **Planned Enhancements:** Minimax/AI opponent, GUI implementation (OpenGL/DirectX), networked multiplayer, Irvine32 sound effects, customizable themes/boards (`4×4`, `5×5`), and persistent scoreboards.
 
 ---
-
-## Note on Extracted Code
-
-The source file [`src/TicTacToe.asm`](src/TicTacToe.asm) was extracted directly from the project report, preserving the original implementation and adding the missing `,0` null terminator on the `instructions` string so `WriteString` terminates reliably across linker layouts.
